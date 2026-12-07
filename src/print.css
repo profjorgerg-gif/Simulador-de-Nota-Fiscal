@@ -8,4 +8,9 @@
   .danfe section h3 { padding: 3px 5px !important; font-size: 9px !important; }
   .cabecalho-img { max-height: 28mm !important; object-fit: contain !important; }
   .watermark { font-size: 34px !important; }
+  .tabela-reforma { font-size: 7px !important; }
+  .tabela-reforma th, .tabela-reforma td { padding: 1px 2px !important; }
+  .reforma-bloco { margin-top: 3px !important; page-break-inside: avoid !important; }
+  .reforma-totais-col span { padding: 3px !important; font-size: 9px !important; }
+  .reforma-totais-destaque span { font-size: 12px !important; }
 }
