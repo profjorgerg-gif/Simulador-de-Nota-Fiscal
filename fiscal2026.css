@@ -1,0 +1,16 @@
+.fiscal-banner,.fiscal-ok{display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap;border:1px solid #a9cdbf;background:#eef8f4;color:#17473b;border-radius:10px;padding:10px 14px;margin-bottom:14px}.fiscal-banner b,.fiscal-ok b{font-size:14px}.fiscal-banner span,.fiscal-ok span{font-size:12px;color:#55766b}.fiscal-help{font-size:12px;line-height:1.45;color:#5d6d67;margin:10px 0 0}.fiscal-ok{margin-top:16px;background:#e9f7ef;border-color:#91c9a7}.taxcard small{display:block;margin-top:4px}.taxcard.reforma{outline:1px solid #b9d9cf;background:#f5fbf8}@media(max-width:768px){.fiscal-banner,.fiscal-ok{align-items:flex-start;flex-direction:column}.taxedit{grid-template-columns:1fr 1fr!important}}
+/* Leiaute de DANFE da Reforma Tributária (NT 2026.010), automático a partir de 2027 */
+.reforma-bloco{margin-top:10px}
+.reforma-crt{font-weight:700}
+.tabela-reforma{font-size:10px}
+.tabela-reforma th,.tabela-reforma td{padding:3px 4px;text-align:center;vertical-align:middle}
+.tabela-reforma td:nth-child(2){text-align:left}
+.reforma-totais{display:grid;grid-template-columns:1fr 1fr 1fr 1.2fr;gap:6px;border:1px solid #333;padding:6px;align-items:stretch}
+.reforma-totais-col{display:flex;flex-direction:column;gap:6px}
+.reforma-totais-col span{border:1px solid #9dbce8;background:var(--blue);border-radius:6px;padding:6px;font-size:11px;display:block;line-height:1.5}
+.reforma-totais-destaque{border:2px solid #17473b;background:#eef8f4;border-radius:6px;padding:8px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:4px;font-size:12px;text-align:center}
+.reforma-totais-destaque span{font-size:16px;font-weight:900;color:var(--green2)}
+.reforma-nota{display:block;color:var(--muted);font-size:10px;margin-top:6px;line-height:1.4}
+.reforma-info{font-weight:700;color:var(--green2);margin:6px 0 0}
+@media(max-width:900px){.reforma-totais{grid-template-columns:1fr 1fr}}
+@media print{.tabela-reforma{font-size:9px}.reforma-bloco{page-break-inside:avoid}}
